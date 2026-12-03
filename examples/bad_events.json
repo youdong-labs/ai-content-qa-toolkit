@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "id": 201,
+      "title": "坏样本",
+      "body": "在这一刻，他不禁深邃的眼眸中闪过一丝命运的齿轮，ExampleBrand 的广告在港区亮起。",
+      "stage": "cruise",
+      "category": "trade",
+      "once": false,
+      "cooldown": 0,
+      "cond": "",
+      "cond_prev": 999,
+      "effects": {
+        "unknown_attr": 5
+      },
+      "flags_add": [
+        "not_a_flag"
+      ],
+      "options": []
+    }
+  ]
+}

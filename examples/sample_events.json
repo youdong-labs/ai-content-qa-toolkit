@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "body": "离港广播响过三遍，货舱的固定索还差最后一道没有锁死。值班员说再有二十分钟就能完工，但航道窗口只剩十五分钟，错过就要多等一整天。",
+      "category": "hazard",
+      "cond": "",
+      "cond_prev": null,
+      "cooldown": 0,
+      "effects": {
+        "hull": -2
+      },
+      "flags_add": [],
+      "id": 101,
+      "once": false,
+      "options": [
+        {
+          "effects": {
+            "funds": -30
+          },
+          "flags_add": [],
+          "result": "窗口还剩三分钟时冲出泊位",
+          "text": "不等了，带索离港"
+        },
+        {
+          "effects": {
+            "morale": 3
+          },
+          "flags_add": [],
+          "result": "第二天清晨排第一个窗口",
+          "text": "等完工，稳妥离港"
+        }
+      ],
+      "stage": "departure",
+      "title": "离港延误"
+    },
+    {
+      "body": "巡航第三周，货舱的温度传感器开始间歇报警，读数在正常值上下跳动。工程师拆开面板看了半天，说线路没有烧，只是接头氧化得厉害。",
+      "category": "hazard",
+      "cond": "",
+      "cond_prev": null,
+      "cooldown": 0,
+      "effects": {
+        "hull": -3
+      },
+      "flags_add": [],
+      "id": 102,
+      "once": false,
+      "options": [],
+      "stage": "cruise",
+      "title": "传感器报警"
+    },
+    {
+      "body": "一艘挂着自由贸易旗的小艇靠了过来，艇主自称老麦，说手里有一批没有登记的香料，价格只有市价的六成，只收现金，不问来路。",
+      "category": "trade",
+      "cond": "",
+      "cond_prev": null,
+      "cooldown": 0,
+      "effects": {},
+      "flags_add": [],
+      "id": 103,
+      "once": false,
+      "options": [
+        {
+          "effects": {
+            "funds": 80
+          },
+          "flags_add": [
+            "smuggler_deal"
+          ],
+          "result": "香料装舱，账上多出一笔",
+          "text": "收下这批货"
+        },
+        {
+          "effects": {
+            "morale": 2
+          },
+          "flags_add": [
+            "met_trader"
+          ],
+          "result": "老麦留下一个通讯频段",
+          "text": "婉拒，但请他喝一杯"
+        }
+      ],
+      "stage": "cruise",
+      "title": "小艇上的老麦"
+    },
+    {
+      "body": "深空段的引力读数出现周期性抖动，导航员把星图放大了三倍，才在航线边缘找到一颗没有登记的小行星，它的引力正一下下扯着船身。",
+      "category": "hazard",
+      "cond": "",
+      "cond_prev": null,
+      "cooldown": 0,
+      "effects": {
+        "hull": -5
+      },
+      "flags_add": [],
+      "id": 104,
+      "once": false,
+      "options": [
+        {
+          "effects": {
+            "funds": -50
+          },
+          "flags_add": [],
+          "result": "多烧三成燃料，航线拉直",
+          "text": "烧燃料绕行"
+        },
+        {
+          "effects": {
+            "hull": -8
+          },
+          "flags_add": [],
+          "result": "贴着引力边缘滑了过去",
+          "text": "借引力弹弓省燃料"
+        }
+      ],
+      "stage": "deep_space",
+      "title": "未登记的小行星"
+    },
+    {
+      "body": "返航前夜，船员们把餐厅的长桌拼了起来，厨子端出藏了半年的冻肉。轮机长喝多了，拉着你的手说，下一趟还跟你跑，不管去哪。",
+      "category": "crew",
+      "cond": "",
+      "cond_prev": 103,
+      "cooldown": 0,
+      "effects": {
+        "morale": 6
+      },
+      "flags_add": [
+        "crew_bond"
+      ],
+      "id": 105,
+      "once": true,
+      "options": [],
+      "stage": "homeward",
+      "title": "返航前的聚餐"
+    },
+    {
+      "body": "港务的拖船在锚地外等了四个小时才排到你们。引水员登船时脸色不好看，说今天的风浪把三艘船的靠泊顺序全打乱了，你们算运气好的。",
+      "category": "encounter",
+      "cond": "",
+      "cond_prev": null,
+      "cooldown": 0,
+      "effects": {
+        "funds": -10
+      },
+      "flags_add": [],
+      "id": 106,
+      "once": false,
+      "options": [],
+      "stage": "homeward",
+      "title": "锚地排队"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"attrs":["funds","morale","hull"],"body_len":[40,90],"categories":["encounter","trade","hazard","crew"],"fallback_min_per_stage":1,"flags":["met_trader","saved_liner","smuggler_deal","crew_bond"],"option_result_len":[10,20],"stages":["departure","cruise","deep_space","homeward"],"title_len":[2,20]}

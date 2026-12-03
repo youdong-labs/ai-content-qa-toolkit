@@ -1,0 +1,4 @@
+# Example banned-words file: one word per line, '#' starts a comment.
+# Put real-world brand names, IP names or anything your project must avoid.
+ExampleBrand
+SecretProjectName
